@@ -10,10 +10,11 @@
     <img src="https://img.shields.io/badge/GitHub-sakkee37-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
 ---
 
 ### 🧑‍💻 About Me
-- 🎓 Computer Science undergraduate at **Hainan University**(2024-2028)
+- 🎓 Computer Science undergraduate at **Hainan University (2024–2028)**
 - ⚙️ Focused on **Go Backend Engineering** (Gin / GORM / Redis / RabbitMQ) & **Multi-Agent Systems**
 - 🌍 Contributing to Go & AI open-source ecosystems (`gofiber/fiber`, `redis/go-redis`, `go-openai`, `cloudwego/eino-ext`)
 
@@ -36,18 +37,11 @@
 
 ### 🚀 Open Source Contributions
 
-| Repository | Pull Request | Summary |
-| :--- | :--- | :--- |
-| **gofiber/fiber** | [#4981](https://github.com/gofiber/fiber/pull/4981) | Preserve slice capacity and clear stale pointers in pooled `client.Request` / `Response` `Reset()` |
-| **redis/go-redis** | [#4506](https://github.com/redis/go-redis/pull/4506) | Omit empty optional `mode` argument in Redis Streams `XAckDel`, `XDelEx`, and `XTrim*Mode` |
-| **sashabaranov/go-openai** | [#1152](https://github.com/sashabaranov/go-openai/pull/1152) | Support `include[]=logprobs` and response `Logprobs` in Audio Transcription API |
-| **cloudwego/eino-ext** | [#1094](https://github.com/cloudwego/eino-ext/pull/1094) | Support configurable `BaseURL` for `bingsearch` tool |
-
----
-
-### 📦 Featured Projects
-
-- **[EvoAgent](https://github.com/sakkee37/EvoAgent)** — Multi-Agent PR code reviewer backed by Redis Streams, PostgreSQL, and deterministic static checks
-- **[DevFlow-AI](https://github.com/sakkee37/DevFlow-AI)** — Full-stack AI Agent for GitHub Issue analysis, PR review, and CI troubleshooting
+| Repository | Pull Request | Status | Summary |
+| :--- | :--- | :---: | :--- |
+| **gofiber/fiber** | [#4981](https://github.com/gofiber/fiber/pull/4981) | Merged | Preserve slice capacity and clear stale pointers in pooled `client.Request` / `Response` `Reset()` |
+| **redis/go-redis** | [#4506](https://github.com/redis/go-redis/pull/4506) | Open | Omit empty optional `mode` argument in Redis Streams `XAckDel`, `XDelEx`, and `XTrim*Mode` |
+| **sashabaranov/go-openai** | [#1152](https://github.com/sashabaranov/go-openai/pull/1152) | Open | Support `include[]=logprobs` and response `Logprobs` in Audio Transcription API |
+| **cloudwego/eino-ext** | [#1094](https://github.com/cloudwego/eino-ext/pull/1094) | Open | Support configurable `BaseURL` for `bingsearch` tool |
 
 ---
