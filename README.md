@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Siyan+Zhou+(%E5%91%A8%E6%80%9D%E5%BB%B6)+%F0%9F%91%8B;Go+Backend+%26+AI+Agent+Developer;Open-Source+Contributor+%7C+CS+%40+Hainan+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Siyan+Zhou+%F0%9F%91%8B;Go+Backend+%26+AI+Agent+Developer;Open-Source+Contributor+%7C+CS+%40+Hainan+University" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -10,7 +10,6 @@
     <img src="https://img.shields.io/badge/GitHub-sakkee37-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
 ---
 
 ### 🧑‍💻 About Me
