@@ -40,7 +40,7 @@
 | Repository | Pull Request | Status | Summary |
 | :--- | :--- | :---: | :--- |
 | **gofiber/fiber** | [#4981](https://github.com/gofiber/fiber/pull/4981) | Merged | Preserve slice capacity and clear stale pointers in pooled `client.Request` / `Response` `Reset()` |
-| **redis/go-redis** | [#4506](https://github.com/redis/go-redis/pull/4506) | Open | Omit empty optional `mode` argument in Redis Streams `XAckDel`, `XDelEx`, and `XTrim*Mode` |
+| **redis/go-redis** | [#4506](https://github.com/redis/go-redis/pull/4506) | Merged | Omit empty optional `mode` argument in Redis Streams `XAckDel`, `XDelEx`, and `XTrim*Mode` |
 | **sashabaranov/go-openai** | [#1152](https://github.com/sashabaranov/go-openai/pull/1152) | Open | Support `include[]=logprobs` and response `Logprobs` in Audio Transcription API |
 | **cloudwego/eino-ext** | [#1094](https://github.com/cloudwego/eino-ext/pull/1094) | Open | Support configurable `BaseURL` for `bingsearch` tool |
 
